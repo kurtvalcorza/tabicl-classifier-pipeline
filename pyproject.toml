@@ -10,7 +10,7 @@ requires-python = ">=3.11"
 # Exact runtime pins (NOTEBOOK_SPEC 1.1 ENV2/PAR2): the standalone tutorial notebooks carry this list verbatim
 # as their inline PINS. It is the release-verified notebook lock set (tutorials/requirements-release.in resolved
 # in tutorials/requirements-release.lock on Python 3.12, incl. torch 2.14.0). huggingface-hub stays at the lock's
-# 1.30.0 because transformers 5.17.0 (needed by the opt-in fine-tuning path) requires huggingface-hub>=1.5.0.
+# 1.32.0 because transformers 5.20.2 (needed by the opt-in fine-tuning path) requires huggingface-hub>=1.31.
 dependencies = [
   "tabicl==2.1.1",
   "safetensors==0.8.0",
@@ -22,8 +22,8 @@ dependencies = [
   "scikit-learn==1.9.0",
   "pyarrow==25.0.1",
   "lightgbm==4.7.0",
-  "huggingface-hub==1.30.0",
-  "transformers==5.17.0",
+  "huggingface-hub==1.32.0",
+  "transformers==5.20.2",
   "wandb==0.30.0",
 ]
 
